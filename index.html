@@ -15,7 +15,7 @@
 </head>
 <body>
 <h1>Paper Launcher Privacy Policy</h1>
-<p class="muted">Effective date: November 30, 2026</p>
+<p class="muted">Effective date: December 9, 2026</p>
 
 <p>Paper Launcher ("Paper", "the app") is an Android home screen. This policy explains what information the app uses, where it goes, and the choices you have. In short: Paper has no accounts, no ads, no analytics, and no servers of its own. Your settings stay on your phone.</p>
 
@@ -23,7 +23,7 @@
 <p>Paper does not collect your name, email address, contacts, messages, photos, browsing history or any other personal information, and it does not track you across apps or websites. The developer does not receive any data from the app.</p>
 
 <h2>Location (weather widget)</h2>
-<p>If you add the weather widget and grant location permission, Paper reads your device's location to show local weather. Instead, you can choose a town for each weather widget by name.</p>
+<p>If you add the weather widget and grant location permission, Paper reads your device's approximate location (accurate to roughly a few kilometres) to show local weather. Paper does not ask for or use precise (GPS) location, and it reads location only while the app is in use, never in the background. Instead, you can choose a town for each weather widget by name.</p>
 <ul>
   <li>Your coordinates are sent over an encrypted connection (HTTPS) to <a href="https://open-meteo.com/">Open-Meteo</a>, a free weather service, only to fetch the forecast. No account, name or device identifier is sent with them. Open-Meteo's own privacy policy is at <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>.</li>
   <li>To show the name of your city, Paper uses Android's built-in geocoder, which may be provided by Google on your device.</li>
@@ -40,17 +40,29 @@
 </ul>
 <p>Paper never reads, stores or sends what your notifications say.</p>
 
-<h2>Calendar (month calendar widget)</h2>
-<p>If you choose to show events on the month calendar and grant calendar permission, Paper reads the titles and times of events from the calendars on your phone, including synced accounts such as Google, to show them under each date. Events are read on your phone only. Paper does not save a copy of them or send them anywhere. You can hide events from the widget's menu, or revoke the permission in Android Settings, at any time.</p>
+<h2>Calendar (month calendar and agenda widgets)</h2>
+<p>If you choose to show events on the month calendar, or add the agenda widget, and grant calendar permission, Paper reads the titles and times of events from the calendars on your phone, including synced accounts such as Google, to show them on the widget. Where your phone's calendar keeps tasks or reminders alongside events, the agenda widget reads their titles and due times too. Events and tasks are read on your phone only. Paper does not save a copy of them or send them anywhere. You can hide events from the month calendar's menu, remove the agenda widget, or revoke the permission in Android Settings, at any time.</p>
 
-<h2>Accessibility service (double tap to lock)</h2>
-<p>Paper includes an optional accessibility service, using Android's Accessibility Service API, for one feature: turning off and locking the screen when you double-tap an empty spot or a widget on the home screen. Android only lets a home screen app lock the screen this way. The service is off until you agree to Paper's in-app explanation and turn it on in Android's Accessibility settings. Its only action is asking Android to lock the screen. It receives no accessibility events, does not read what is on your screen, does not see what you type or which apps you use, and collects, stores or shares no data. You can turn it off in Android Settings at any time.</p>
+<h2>Search widget</h2>
+<p>When you search from the search widget, Paper opens your search in Google, which handles it under Google's own privacy policy. If you tap the microphone, Android's speech recognition service on your phone turns what you say into text for that search; Paper does not record or keep your voice.</p>
+
+<h2>Signal widget</h2>
+<p>The signal widget shows the name and signal strength of your Wi-Fi network and of each SIM or eSIM in your phone. It reads these from Android while the widget is on screen; they are not saved or sent anywhere.</p>
+
+<h2>Accessibility service (gestures and lock screen)</h2>
+<p>Paper includes an optional accessibility service, using Android's Accessibility Service API, for the gestures you set in Settings &rsaquo; Gestures and for quote widgets you give an action. When you use one of those, it can lock the screen, open recent apps or take a screenshot. Android only lets a home screen app do these things this way. Paper never turns it on by itself: it is off until you agree to Paper's in-app explanation and turn it on in Android's Accessibility settings. Its only actions are asking Android to lock the screen, open recent apps or take a screenshot. It receives no accessibility events, does not read what is on your screen, does not see what you type or which apps you use, and collects, stores or shares no data. You can turn it off in Android Settings at any time. Some banking and payment apps refuse to open while any accessibility service is on; that is their own check and not something Paper does.</p>
+
+<h2>Device admin (lock screen)</h2>
+<p>As the other way to lock the screen, you can choose Device admin as the lock method. Paper then asks Android to make it a device administrator with a single permission: locking the screen. Paper uses it only to lock the screen when you use a gesture or tap a quote set to do so; after that, Android asks for your PIN, pattern or password on the next unlock. It cannot see or change anything else on your phone, and collects, stores or shares no data. To uninstall Paper while it is on, turn it off first in Paper's settings or in Android's device admin settings.</p>
+
+<h2>Usage access (screen time widget)</h2>
+<p>If you add the screen time widget and grant usage access in Android Settings, Paper reads how long each app was used today and over the past week to show it on the widget. These figures are read on your phone only; Paper does not save a copy of them or send them anywhere. You can remove the widget or revoke usage access in Android Settings at any time.</p>
 
 <h2>Picture widget</h2>
 <p>Photos you choose for the picture widget are processed entirely on your phone, including the depth effect, which uses Google's on-device ML Kit. Your photos are not uploaded by Paper. Google Play services may download the ML Kit model and may collect limited, anonymous diagnostic data as described in <a href="https://developers.google.com/ml-kit/terms">Google's ML Kit terms</a>.</p>
 
 <h2>Installed apps</h2>
-<p>As a launcher, Paper reads the list of apps installed on your phone so it can show and open them, including apps in a work profile if your phone has one. This list stays on your phone. If another app adds a shortcut to your home screen, such as a web app from a browser, Paper saves that shortcut's name and icon on your phone.</p>
+<p>As a launcher, Paper reads the list of apps installed on your phone so it can show and open them, including apps in a work profile, cloned apps and apps in a private space if your phone has them. This list stays on your phone. To show a NEW tag on recently installed apps, Paper counts how many times you open each of them from Paper, up to three times; these counts stay on your phone. When you long-press an app, Paper asks Android for that app's own shortcuts (such as "New message") to show them in its menu. If another app adds a shortcut to your home screen, such as a web app from a browser, or you add one yourself, Paper saves that shortcut's name and icon on your phone.</p>
 
 <h2>Tips (in-app purchase)</h2>
 <p>Paper offers an optional tip through Google Play. Payment is handled entirely by Google Play; Paper never sees your card or payment details. Google's handling of that information is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
@@ -59,10 +71,10 @@
 <p>If you use the backup feature, Paper saves your settings, including your notes and to-do tasks, to a file in a location you choose, and reads it back when you restore. The file is not sent anywhere by Paper.</p>
 
 <h2>Wallpaper</h2>
-<p>Paper can set its own paper texture as your wallpaper, but only after asking you. It does not read or save your existing wallpaper.</p>
+<p>Paper can set its own paper texture as your home screen wallpaper, but only after asking you. If you choose, it can also put one of its built-in drawings on your lock screen, either as a still picture or as a moving live wallpaper that you confirm in Android's own wallpaper screen. The live wallpaper draws only while your lock screen is showing. Paper does not read or save your existing wallpaper.</p>
 
 <h2>Data retention and deletion</h2>
-<p>Everything Paper stores (settings, the latest forecast, your widget layout, notes, to-do tasks, and the photos and shortcut icons you add) lives on your phone. Uninstalling the app, or clearing its storage in Android Settings, deletes it.</p>
+<p>Everything Paper stores (settings, saved layouts, the latest forecast, your widget layout, notes, note widgets, to-do tasks, the open counts for the NEW tag, and the photos and shortcut icons you add) lives on your phone. Uninstalling the app, or clearing its storage in Android Settings, deletes it.</p>
 
 <h2>Children</h2>
 <p>Paper is not directed at children under 13 and does not knowingly collect information from them.</p>
