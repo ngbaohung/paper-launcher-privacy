@@ -15,7 +15,7 @@
 </head>
 <body>
 <h1>Paper Launcher Privacy Policy</h1>
-<p class="muted">Effective date: December 15, 2026</p>
+<p class="muted">Effective date: December 17, 2026</p>
 
 <p>Paper Launcher ("Paper", "the app") is an Android home screen. This policy explains what information the app uses, where it goes, and the choices you have. In short: Paper has no accounts, no ads, no analytics, and no servers of its own. Your settings stay on your phone.</p>
 
@@ -32,24 +32,26 @@
   <li>Location is optional. You can deny or revoke the permission at any time in Android Settings, or choose a town by name instead; without either, the weather widget doesn't update.</li>
 </ul>
 
-<h2>Notification access (music widget and notification badges)</h2>
-<p>Notification access is optional, and you can turn it off in Android Settings at any time. While Paper holds it, Paper uses it for two things:</p>
+<h2>Notification access (music widget, notification badges and Notifications widget)</h2>
+<p>Notification access is optional, and you can turn it off in Android Settings at any time. While Paper holds it, Paper uses it for three things:</p>
 <ul>
   <li><strong>Music widget:</strong> Android requires this access before a launcher can show and control the music that is playing. Paper reads the active media player (song title, artist, artwork and playback controls).</li>
   <li><strong>Notification badges:</strong> Paper counts how many notifications each app has, including how many messages a chat notification holds. Only these counts are kept, only in memory, and they are shown only if you turn badges on.</li>
+  <li><strong>Notifications widget:</strong> if you add the Notifications widget, Paper reads your current notifications (the app, its title, the text and when it arrived) to list them on the widget. They are kept only in memory while Paper runs, are never written to storage, and are never sent anywhere. Removing the widget stops this.</li>
 </ul>
-<p>Paper never reads, stores or sends what your notifications say.</p>
+<p>Apart from the Notifications widget, Paper does not read what your notifications say. Paper never stores or sends notification content.</p>
 
 <h2>Calendar (month calendar and agenda widgets)</h2>
-<p>If you choose to show events on the month calendar, or add the agenda widget, and grant calendar permission, Paper reads the titles and times of events from the calendars on your phone, including synced accounts such as Google, to show them on the widget. Where your phone's calendar keeps tasks or reminders alongside events, the agenda widget reads their titles and due times too. Events and tasks are read on your phone only. Paper does not save a copy of them or send them anywhere. You can hide events from the month calendar's menu, remove the agenda widget, or revoke the permission in Android Settings, at any time.</p>
+<p>If you choose to show events on the month calendar, or add the agenda widget, and grant calendar permission, Paper reads the titles and times of events from the calendars on your phone, including synced accounts such as Google, to show them on the widget. Where your phone's calendar keeps tasks or reminders alongside events, the agenda widget reads their titles and due times too. Events and tasks are read on your phone only. Paper does not save a copy of them or send them anywhere. You can choose which calendars the widgets show (long-press a calendar widget &rsaquo; Calendars); Paper keeps only that choice, on your phone. You can hide events from the month calendar's menu, remove the agenda widget, or revoke the permission in Android Settings, at any time.</p>
 
 <h2>News page</h2>
 <p>If you add the News page, Paper fetches news headlines over HTTPS from Google News and from the news sites you choose in its Feeds list, and the pictures that go with the stories while they are on screen. Topics and words you add to your feeds are sent to Google News as part of those requests, as a search would be. No account, name or device identifier is sent with them. Your feeds, the sites you block and the latest headlines are kept on your phone; pictures are kept in the app's cache, which Android may clear. Opening a story opens it in your browser, under that site's own privacy policy.</p>
 
-<h2>Search page and contacts</h2>
-<p>The Search page finds apps, app shortcuts and, if you allow it, contacts as you type:</p>
+<h2>Search page, Contacts widget and contacts</h2>
+<p>The Search page finds apps, app shortcuts and, if you allow it, contacts as you type. The Contacts widget shows the people you add to it:</p>
 <ul>
   <li><strong>Contacts:</strong> if you grant contacts permission, Paper reads the names, phone numbers and photos of your contacts on your phone to match what you type, and to let you call or message them from the results. Contacts are read on your phone only. Paper does not save a copy of them or send them anywhere. Contacts are optional: you can turn them off in Search settings or revoke the permission in Android Settings at any time.</li>
+  <li><strong>Contacts widget:</strong> if you add the Contacts widget and grant contacts permission, Paper reads the name, photo and phone numbers of each person you add, and the messaging apps they can be reached in, to show them and let you call or message them. The widget keeps only a reference to each person (Android's contact ID) in your layout, so it can find them again; that reference is also included in saved layouts and backup files. Names, numbers and photos are read on your phone each time and are not saved or sent anywhere. Remove a person or the widget at any time.</li>
   <li><strong>Search engines:</strong> when you tap a search engine (such as Google, Play Store or YouTube, or one you add), Paper opens your search on that service, which handles it under its own privacy policy.</li>
   <li><strong>Recent searches:</strong> searches that opened something are kept on your phone so you can repeat them. You can clear them, or turn Search history off, in Search settings.</li>
   <li><strong>Voice search:</strong> the microphone hands what you say to Google's voice search on your phone; Paper does not record or keep your voice.</li>
@@ -64,8 +66,11 @@
 <h2>Accessibility service (gestures and lock screen)</h2>
 <p>Paper includes an optional accessibility service, using Android's Accessibility Service API, for the gestures you set in Settings &rsaquo; Gestures and for quote widgets you give an action. When you use one of those, it can lock the screen, open recent apps or take a screenshot. Android only lets a home screen app do these things this way. Paper never turns it on by itself: it is off until you agree to Paper's in-app explanation and turn it on in Android's Accessibility settings. Its only actions are asking Android to lock the screen, open recent apps or take a screenshot. It receives no accessibility events, does not read what is on your screen, does not see what you type or which apps you use, and collects, stores or shares no data. You can turn it off in Android Settings at any time. Some banking and payment apps refuse to open while any accessibility service is on; that is their own check and not something Paper does.</p>
 
-<h2>Usage access (screen time widget and app sorting)</h2>
-<p>If you add the screen time widget, or sort apps by Recently used or Most used, and grant usage access in Android Settings, Paper reads when and how long each app was used to show it on the widget or to put your apps in that order. These figures are read on your phone only; Paper does not save a copy of them or send them anywhere. You can remove the widget or revoke usage access in Android Settings at any time.</p>
+<h2>Usage access (screen time and Frequent apps widgets, app sorting)</h2>
+<p>If you add the screen time or Frequent apps widget, or sort apps by Recently used or Most used, and grant usage access in Android Settings, Paper reads when and how long each app was used to show it on the widget or to put your apps in that order. Without usage access, the Frequent apps widget uses its own count of the apps you open from Paper, which stays on your phone. These figures are read on your phone only; Paper does not save a copy of them or send them anywhere. You can remove the widget or revoke usage access in Android Settings at any time.</p>
+
+<h2>Next alarm widget</h2>
+<p>The Next alarm widget reads the time of your phone's next alarm from Android, to show it and count down to it. Its quick timer buttons ask your clock app to start a timer, using Android's permission to set alarms; Paper does not read or change your other alarms. Nothing is saved or sent anywhere.</p>
 
 <h2>Quick toggle and Pomodoro widgets</h2>
 <p>The quick toggle widgets show whether Wi-Fi, mobile data, NFC, auto-rotate, the flashlight or Do Not Disturb is on. To switch Do Not Disturb, Paper asks for Android's Do Not Disturb access, and to switch auto-rotate, for permission to change system settings; both are optional and can be revoked in Android Settings. The Pomodoro widget can post a notification when a round ends, if you allow notifications. None of this is saved or sent anywhere.</p>
@@ -86,7 +91,7 @@
 <p>Paper can set its own paper texture as your home screen wallpaper, but only after asking you. If you choose, it can also put one of its built-in drawings on your lock screen, either as a still picture or as a moving live wallpaper that you confirm in Android's own wallpaper screen. The live wallpaper draws only while your lock screen is showing. Paper does not read or save your existing wallpaper.</p>
 
 <h2>Data retention and deletion</h2>
-<p>Everything Paper stores (settings, saved layouts, the latest forecast, your widget layout, notes, note widgets, to-do tasks, the open counts for the NEW tag, your news feeds and latest headlines, your recent searches, and the photos and shortcut icons you add) lives on your phone. Uninstalling the app, or clearing its storage in Android Settings, deletes it.</p>
+<p>Everything Paper stores (settings, saved layouts, the latest forecast, your widget layout, notes, note widgets, to-do tasks, the open counts for the NEW tag, your news feeds and latest headlines, your recent searches, app drawer folders, the calendars you chose to show, the contact references on a Contacts widget, and the photos and shortcut icons you add) lives on your phone. Uninstalling the app, or clearing its storage in Android Settings, deletes it.</p>
 
 <h2>Children</h2>
 <p>Paper is not directed at children under 13 and does not knowingly collect information from them.</p>
